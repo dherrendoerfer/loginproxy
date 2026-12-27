@@ -1,0 +1,57 @@
+{
+  "users": {
+    "alice": {
+      "password": "s3cret",
+      "targetURL": "http://127.0.0.1:19991"
+    },
+    "bob": {
+      "password": "hunter2",
+      "targetURL": "http://127.0.0.1:19992"
+    },
+    "carol": {
+      "token": "000000-0000-00",
+      "targetURL": "http://127.0.0.1:19993"
+    },
+    "dave": {
+      "token": "111111-1111-11",
+      "targetURL": "http://127.0.0.1:19994",
+      "keepTokenInPath": true
+    },
+    "erin": {
+      "token": "222222-2222-22",
+      "targetURL": "http://127.0.0.1:19995",
+      "redirectOnLogin": false
+    },
+    "frank": {
+      "token": "333333-3333-33",
+      "targetURL": "http://127.0.0.1:19996",
+      "transparent": true
+    },
+    "owncloud": {
+      "token": "thisoc",
+      "targetURL": "http://192.168.178.7:7080",
+      "transparent": true,
+      "restricted_to": "home"
+    },
+    "erin": {
+      "token": "444444-4444-44",
+      "targetURL": "__parking",
+      "parking_group": "home"
+    }
+  },
+  "sessionTimeoutSeconds": 300,
+  "publicHostname": "www.example.org",
+  "noHttp2": false,
+  "sshForward": "127.0.0.1:22",
+  "certRenewCommand": "/usr/local/bin/renew-cert.sh",
+  "loginRateLimit": {
+    "maxFailures": 10,
+    "windowSeconds": 300,
+    "blockSeconds": 900
+  },
+  "connBlock": {
+    "maxFailures": 5,
+    "windowSeconds": 300,
+    "blockSeconds": 3600
+  }
+}
